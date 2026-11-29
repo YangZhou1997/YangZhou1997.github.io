@@ -295,21 +295,16 @@ PhD and prior work
 
 ## Service
 
-* Organizer:
-  * Co-Chair for SIGCOMM Artifact Evaluation 2024  
-* Program Committee: 
-  * ACM ATC 2027
-  * MLSys 2027 (ERC/Extended Review Committee)
-  * ICNP 2026
-  * APSys 2026
-  * SIGCOMM Workshop on Networks for AI Computing (NAIC) 2025, 2026
-  * EuroSys 2026
-  * ASPLOS 2026
-  * NSDI 2026
-  * OSDI 2025
-  * SIGCOMM Poster/Demo 2023, 2024, 2025
-  * SIGCOMM Workshop on eBPF and Kernel Extensions 2024, 2025
+* Program Committee:
+  * ACM SOSP 2027 (Light), ACM ATC 2027, MLSys 2027 (Extended Review Committee)
+  * ACM APSys, IEEE ICNP, USENIX NSDI, ACM EuroSys, ACM ASPLOS 2026
+  * USENIX OSDI 2025
+  * ACM SIGCOMM Workshop on eBPF and Kernel Extensions 2024, 2025
+  * ACM SIGCOMM Workshop on Networks for AI Computing 2025, 2026
+  * ACM SIGCOMM Poster/Demo 2023, 2024, 2025
   * IEEE INFOCOM: Workshop on Networking Algorithms 2020
+* Co-Chair:
+  * ACM SIGCOMM Artifact Evaluation 2024
 
 <!-- ## Highlighted Projects -->
 
