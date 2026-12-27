@@ -20,11 +20,11 @@ I received my B.S. in Computer Science at Peking University in 2018, advised by 
 I was supported by a Google PhD Fellowship in Systems and Networking (see my [app materials](./materials/google_fellowship_cv_rs.pdf)). 
 
 ## Updates
+* Nov 2026, I launched [Distributed ML Systems](https://uccl-project.github.io/distml/), a free online course based on UCCL research!
 * June 2026, check the llm-d [blogpost](https://llm-d.ai/blog/networking-for-distributed-inference-llm-d) on networking for distributed inference with the UCCL backend!
 * May 2026, LEANN wins MLSys Best Paper Award!
 * Mar 2026, both UCCL papers ([UCCL-Tran](https://www.usenix.org/system/files/osdi26-zhou-yang.pdf) and [UCCL-EP](https://www.usenix.org/system/files/osdi26-mao-ziming-uep.pdf)) accepted to OSDI'26!
 * Feb 2026, check the llm-d [blogpost](https://llm-d.ai/blog/llm-d-v0.5-sustaining-performance-at-scale) on how they use UCCL to achieve resilient networking for KV cache transfer! 
-* Jan 2026, LEANN and FCP to appear at MLSys'26!
 <!-- * Dec 2025, [UCCL-EP](https://arxiv.org/pdf/2512.19849) for portable expert-parallel communication (AMD, Broadcom, AWS EFA)! -->
 <!-- * Dec 2025, UCCL talk at UIUC -->
 <!-- * Nov 2025, BlendServe to appear at ASPLOS'26! -->
@@ -53,15 +53,35 @@ I also work(ed) with:
 
 ## Publications
 
+2027
+
+* CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?
+<br>Shuang Ma, Yuyi Li, Yihan Zhang, Hezhi Xie, Danyang Chen, Shuyang Ji, Ziming Mao, Cheng Ji, Ansha Prashanth, Wenting Yang, Yiran Wang, Chihan Cui, Pei Yu Lin, Ion Stoica, <u>Yang Zhou</u>
+<br>[[arXiv](https://arxiv.org/pdf/2608.04450)]
+<br>**AAAI 2027**. AAAI Conference on Artificial Intelligence
+<br>**<span style="color:red">Oral presentation</span>**
+
 2026
+
+* Reducing Memory Fragmentation in Multimodal Training
+<br>Yihan Zhang, Ziming Mao, Weiqi Feng, Jingji Chen, Scott Shenker, Ion Stoica, Yanghua Peng, <u>Yang Zhou</u>
+<br>Dec 2026
+
+* StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains
+<br>Ziming Mao, Zhongjie Chen, Jiaxiang Yu, William X. Zheng, Yifan Qiao, <u>Yang Zhou</u>, Scott Shenker, Ion Stoica
+<br>[[arXiv Dec 2026](https://arxiv.org/pdf/2612.35240)]
+
+* Characterizing and Optimizing LLM Serving on Chiplet GPUs
+<br>Chihan Cui, <u>Yang Zhou</u>, Ming Liu
+<br>[[arXiv Dec 2026](https://arxiv.org/pdf/2612.39729)]
+
+* UCCL-Fuse: Multi-GPU Fused Kernels for LLM Inference over RDMA
+<br>Xingyu Xiang, Lingfan Yu, Zhiying Xu, Ziming Mao, Haozheng Fan, Shi Jin, Minlan Yu, Jun Wu, Yida Wang, <u>Yang Zhou</u>
+<br>Oct 2026
 
 * mKernel: Fast Multi-GPU, Multi-Node Fused Kernels
 <br>Ziming Mao, Yihan Zhang, Shawn Wei Chew, Shuang Ma, Costin Raiciu, <u>Yang Zhou</u>, Scott Shenker, Ion Stoica
 <br>[[Arxiv Sep 2026](https://arxiv.org/pdf/2609.13585)]
-
-* CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?
-<br>Shuang Ma, Yuyi Li, Yihan Zhang, Hezhi Xie, Danyang Chen, Shuyang Ji, Ziming Mao, Cheng Ji, Ansha Prashanth, Wenting Yang, Yiran Wang, Chihan Cui, Pei Yu Lin, Ion Stoica, <u>Yang Zhou</u>
-<br>[[Arxiv Aug 2026](https://arxiv.org/pdf/2608.04450)]
 
 * ConServe: Fine-Grained GPU Harvesting for LLM Online and Offline Co-Serving
 <br> Yifan Qiao, Shu Anzai, Shan Yu, Haoran Ma, Shuo Yang, Yang Wang, Miryung Kim, Yongji Wu, <u>Yang Zhou</u>, Jiarong Xing, Joseph Gonzalez, Ion Stoica, Harry Xu
@@ -85,7 +105,7 @@ I also work(ed) with:
 <br>[[Paper](https://www.usenix.org/system/files/osdi26-zhou-yang.pdf)]
 [[homepage](https://uccl-project.github.io/)]
 [[slides](https://docs.google.com/presentation/d/1LQxZzxghRmua4FkfQjWu69wXy9hrs9V_tXrXt_DT-F4/edit?usp=sharing)]
-[[code](https://github.com/uccl-project/uccl)]
+[[code](https://github.com/uccl-project/uccl)] · [1,700+ GitHub stars](https://github.com/uccl-project/uccl/stargazers)
 [![GitHub Repo stars](https://img.shields.io/github/stars/uccl-project/uccl?style=social)](https://github.com/uccl-project/uccl/stargazers)
 <br> Used by IBM/Red Hat/Google llm-d ([blog1](https://llm-d.ai/blog/llm-d-v0.5-sustaining-performance-at-scale), [blog2](https://llm-d.ai/blog/networking-for-distributed-inference-llm-d)), [Nvidia NIXL](https://github.com/ai-dynamo/nixl/releases/tag/0.9.0), [AMD TheRock](https://github.com/ROCm/TheRock/tree/main/external-builds/uccl)
 <br>**OSDI 2026**. USENIX Symposium on Operating Systems Design and Implementation
